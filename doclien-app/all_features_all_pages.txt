@@ -1,0 +1,310 @@
+================================================================================
+DOCLIEN CRM - COMPREHENSIVE FEATURES GUIDE FOR ALL PAGES
+================================================================================
+
+This document details all the pages currently implemented in the DOCLIEN CRM,
+organized by module, including descriptions of their core features, inputs, 
+data integrations, and target operations.
+
+--------------------------------------------------------------------------------
+1. DASHBOARD MODULE
+--------------------------------------------------------------------------------
+* Main Dashboard (Dashboard.jsx)
+  - Core Features: Key performance metrics overview, sales summary charts, 
+    low-stock item counters, recent activity streams, pending tasks summary.
+  - Interactive: Time period filters, direct action shortcut buttons.
+
+* Performance Dashboard (PerformanceDashboard.jsx)
+  - Core Features: In-depth revenue analysis, staff conversion rates, average
+    order value tracking, monthly profit/loss visualizations.
+  - Interactive: Visual chart filtering, performance comparison widgets.
+
+* Cron Jobs (CronJobs.jsx)
+  - Core Features: Centralized runner for scheduled automation tasks.
+  - Interactive: Job listings with status (Success/Warning/Failed), manual
+    "Run Now" buttons, real-time log viewers with exit codes/operation trails.
+
+* Feature Flags (FeatureFlags.jsx)
+  - Core Features: Application feature toggle board to enable/disable modules
+    or settings (e.g. UPI payments, loyalty systems) dynamically.
+  - Interactive: Search & filter, edit feature toggles, full audit trail.
+
+* Compliance (Compliance.jsx)
+  - Core Features: System verification checklist for GDPR/data rules.
+  - Interactive: Verification triggers, status logs.
+
+* Data Anonymizer (DataAnonymizer.jsx)
+  - Core Features: Customer identity redaction console for privacy compliance.
+  - Interactive: Select fields to mask, process bulk anonymization.
+
+--------------------------------------------------------------------------------
+2. SALES MODULE
+--------------------------------------------------------------------------------
+* Billing / POS System (Billing.jsx)
+  - Core Features: Quick POS checkout interface, product search, cart manager,
+    tax/GST calculations, discount codes, multi-payment options (cash/card/UPI).
+  - Interactive: Scan barcodes, adjust quantity, hold carts, generate invoices.
+
+* Quotation Builder (QuotationBuilder.jsx)
+  - Core Features: Draft and manage custom quotations for prospective clients.
+  - Interactive: Dynamic item pricing, custom terms, save/email as PDF.
+
+* Delivery Challan (DeliveryChallan.jsx)
+  - Core Features: Draft, track, and dispatch goods delivery challans.
+  - Interactive: Select linked sales orders, record carrier info, log status.
+
+* Returns & Refunds (ReturnsRefunds.jsx)
+  - Core Features: Manage returned goods, issue cash/store credit refunds.
+  - Interactive: Lookup invoices, select items to return, update inventory counts.
+
+* Bulk Price Update (BulkPriceUpdate.jsx)
+  - Core Features: Update prices for hundreds of catalog items simultaneously.
+  - Interactive: Filter by brand/category, select adjustment type (percentage
+    increase/decrease or fixed amount), review changes in preview table, 
+    apply updates with batch progress, undo last batch from log.
+
+* Coupon Manager (CouponManager.jsx)
+  - Core Features: Create and administer discount coupons for customers.
+  - Interactive: Set expiry, minimum cart value, discount percentage/fixed,
+    usage count limits, view analytics per coupon.
+
+* Upsell Engine (UpsellEngine.jsx)
+  - Core Features: Configure cross-sell and upgrade recommendation rules.
+  - Interactive: Set product trigger-target associations (bought together,
+    accessories, upgrade), drag priorities, view impression/conversion logs.
+
+* Commission Payout (CommissionPayout.jsx)
+  - Core Features: Track, calculate, and distribute sales staff commissions.
+  - Interactive: Month-year period selector, commission configuration per role,
+    automatic payout status toggles, exportable CSV reports, trend charts.
+
+* Field Sales (FieldSales.jsx)
+  - Core Features: Tracking offsite sales visits, check-ins, and orders.
+  - Interactive: Geo-location loggers, direct sales order submissions.
+
+--------------------------------------------------------------------------------
+3. CRM MODULE
+--------------------------------------------------------------------------------
+* Leads Kanban (LeadsKanban.jsx)
+  - Core Features: Pipeline board for tracking prospects.
+  - Interactive: Drag-and-drop lead cards across status columns (New, Connected,
+    Quoted, Closed Won, Closed Lost), search, filter by tag, add quick notes.
+
+* Deals Pipeline (DealsPipeline.jsx)
+  - Core Features: Large deal value tracking, contract milestones, close dates.
+  - Interactive: Value aggregators, custom deal stages, pipeline health indexes.
+
+* Sales Forecast (SalesForecast.jsx)
+  - Core Features: Projection charts predicting quarterly/annual revenue.
+  - Interactive: Confidence level adjusters, target margin lines.
+
+* Customer 360 (Customer360.jsx)
+  - Core Features: Consolidated view of a customer's history.
+  - Interactive: View billing logs, communication histories, support tickets,
+    loyalty points, credit limits, and custom notes in tabs.
+
+* Target Board (TargetBoard.jsx)
+  - Core Features: Set monthly targets and track team achievements.
+  - Interactive: Leaderboard sorting, progress trackers, achievement badges.
+
+* A/B Testing (AbTesting.jsx)
+  - Core Features: Marketing template and messaging tests (subject, body, split).
+  - Interactive: Wizard-driven test creator, live splits, statistics viewer.
+
+--------------------------------------------------------------------------------
+4. CUSTOMERS MODULE
+--------------------------------------------------------------------------------
+* Customers Database (CustomersDatabase.jsx)
+  - Core Features: Directory of all business customers and contacts.
+  - Interactive: Add/edit customer profiles, tag segments, search/sort directories.
+
+* Credit Ledger (CreditLedger.jsx)
+  - Core Features: Outstanding debt sheets, credit histories, payment records.
+  - Interactive: Adjust credit limits, log incoming payments, send balance alerts.
+
+* Credit Application (CreditApplication.jsx)
+  - Core Features: Approve/reject requests for credit limit extensions.
+  - Interactive: View requested limit vs transaction history, fill rejection 
+    reasons, update profile status in one click.
+
+* Segment Analyser (CustomerSegmentAnalyser.jsx)
+  - Core Features: RFM-based segmentation (Champions, At Risk, Loyal, Lost).
+  - Interactive: Doughnut charts, filter tables by segment, actionable insights.
+
+* Loyalty Program (LoyaltyProgram.jsx)
+  - Core Features: Point rules (points per rupee), tiers, rewards.
+  - Interactive: Configure point multiplier rates, track user point ledger.
+
+* Feedback & Reviews (CustomerFeedback.jsx)
+  - Core Features: Centralized feedback, ratings, customer satisfaction trends.
+  - Interactive: Search feedback text, filter by rating, log resolution notes.
+
+* Appointment Booking (AppointmentBooking.jsx)
+  - Core Features: Scheduler for service calls, consultations, and visits.
+  - Interactive: Calendar picking, staff assigners, SMS reminder triggers.
+
+* Customer Onboarding (CustomerOnboarding.jsx)
+  - Core Features: Checklist tracker for onboarding new corporate clients.
+  - Interactive: Document collection checklist, contract logs, profile status.
+
+* Credit Scoreboard (CreditScoreboard.jsx)
+  - Core Features: Algorithms computing risk indexes based on repayment logs.
+  - Interactive: Color-coded risk indicators, score charts.
+
+--------------------------------------------------------------------------------
+5. INVENTORY MODULE
+--------------------------------------------------------------------------------
+* Products Catalog (Products.jsx / Inventory/Products.jsx)
+  - Core Features: Master catalog for SKUs, images, specs, variants.
+  - Interactive: Set tax rates, category labels, search/filter products list.
+
+* Batch Tracking (BatchTracking.jsx)
+  - Core Features: Expiry date manager, serial number matching, batch lots.
+  - Interactive: Search batches by number, filter upcoming expiries.
+
+* Stock Transfer (StockTransfer.jsx)
+  - Core Features: Inter-warehouse or godown stock movement logs.
+  - Interactive: Request transfers, confirm dispatches/deliveries.
+
+* Procurement (Procurement.jsx)
+  - Core Features: Purchase orders, raw material requests, vendor orders.
+  - Interactive: Auto-generate order lists based on stock, track order statuses.
+
+* Warehouse (Warehouse.jsx)
+  - Core Features: Manage multiple warehouses and locations.
+  - Interactive: Add/edit warehouse metadata, view global capacities.
+
+* Godown Layout (GodownLayout.jsx)
+  - Core Features: Heatmap indicating physical stock layout in bins.
+  - Interactive: Clickable floor map grid, bin details, reorder status color codes.
+
+* Loading/Unloading Log (LoadingUnloadingLog.jsx)
+  - Core Features: Tracking goods coming in and going out of the loading bay.
+  - Interactive: Capture vehicle details, driver names, product logs, print 
+    delivery challans.
+
+* Asset Tracking (AssetTracking.jsx)
+  - Core Features: Register for company-owned electronics, furniture, vehicles.
+  - Interactive: Log depreciation options, schedules, assignments, values.
+
+* Fleet Management (FleetManagement.jsx)
+  - Core Features: Log of delivery vehicles, fuel expenditures, maintenance tasks.
+  - Interactive: Odometer logs, cost cards, capacity utilization gauges.
+
+* Route Planner (RoutePlanner.jsx)
+  - Core Features: Multi-stop delivery mapping for drivers.
+  - Interactive: Drag-and-drop stop sequences, print path directions.
+
+* Product Comparison (ProductComparison.jsx)
+  - Core Features: Side-by-side comparison of catalog items for customers.
+  - Interactive: Compare up to 4 items on prices, dimensions, stock, specs.
+
+--------------------------------------------------------------------------------
+6. FINANCE MODULE
+--------------------------------------------------------------------------------
+* Invoices (Invoices.jsx)
+  - Core Features: Financial invoices directory, payments log, due trackers.
+  - Interactive: Search/filter invoices, send overdue reminders.
+
+* Multi-Currency Invoice (MultiCurrencyInvoice.jsx)
+  - Core Features: Create invoices in foreign currencies (USD, EUR, GBP, etc.).
+  - Interactive: Exchange rate input, side-by-side INR equivalent calculators,
+    specialized print format.
+
+* Fixed Assets (FixedAssets.jsx)
+  - Core Features: Track asset values, depreciation runs, tax deductions.
+  - Interactive: SLM/WDV calculation triggers, depreciation logs.
+
+* Petty Cash (PettyCash.jsx)
+  - Core Features: Track cash boxes, minor office expenses, daily balances.
+  - Interactive: Log cash in/out, attach receipt references, view trend charts.
+
+* Bank Reconciliation (BankReconciliation.jsx)
+  - Core Features: Match bank statements with transaction logs.
+  - Interactive: Upload CSV statements, mark items reconciled.
+
+* TDS Management (TdsManagement.jsx)
+  - Core Features: Track tax deducted at source for invoices/vendors.
+  - Interactive: Quarterly computations, certificate logs.
+
+* Loan Manager (LoanManager.jsx)
+  - Core Features: Track business loan repayments, EMIs, interest.
+  - Interactive: Loan schedules, amortization tables, payment alerts.
+
+* Expense Approval (ExpenseApproval.jsx)
+  - Core Features: Flow for managers to review and approve staff expenses.
+  - Interactive: Approve/Reject actions, receipt upload modals, budget logs.
+
+* Subscription Manager (SubscriptionManager.jsx)
+  - Core Features: Recurring billing logs, packages, renewals.
+  - Interactive: Plan adjusters, automated invoice frequency setups.
+
+--------------------------------------------------------------------------------
+7. TEAM & SECURITY MODULE
+--------------------------------------------------------------------------------
+* Team Management (TeamManagement.jsx)
+  - Core Features: Employee roster, profiles, active logins.
+  - Interactive: Add/edit staff, assign departments, reset passwords.
+
+* Role Customizer (RoleCustomizer.jsx)
+  - Core Features: Permission grids (Create, Read, Update, Delete) per role.
+  - Interactive: Assign custom permissions to Owner, Manager, Staff.
+
+* Session Manager (SessionManager.jsx)
+  - Core Features: Track active user session logs.
+  - Interactive: View device/IP/login time, trigger force logouts per session.
+
+* IP Whitelist (IpWhitelist.jsx)
+  - Core Features: Security filter to restrict logins to specific IP ranges.
+  - Interactive: Whitelist toggles, CIDR range additions, audit log.
+
+* Data Retention Policy (DataRetentionPolicy.jsx)
+  - Core Features: Auto-deletion logs rules for databases.
+  - Interactive: Adjust sliders for data expiration periods, trigger policy runs.
+
+--------------------------------------------------------------------------------
+8. SETTINGS & ADMIN MODULE
+--------------------------------------------------------------------------------
+* Business Settings (BusinessSettings.jsx)
+  - Core Features: Configure business name, logo, contact, GST numbers.
+  - Interactive: Forms editing, file upload.
+
+* Backup & Restore (BackupRestore.jsx)
+  - Core Features: Create and manage raw system database backups.
+  - Interactive: Trigger manual backup snapshots, restore confirmation triggers.
+
+* Encrypted Backups (EncryptedBackups.jsx)
+  - Core Features: Client-side AES-256 encrypted backups.
+  - Interactive: Set/confirm encryption passwords, decrypt & download options.
+
+* Global Currency (GlobalCurrency.jsx)
+  - Core Features: Setup foreign exchange rates.
+  - Interactive: Set currency codes/symbols, manual rate adjustment grids.
+
+* Demo Data Generator (DemoDataGenerator.jsx)
+  - Core Features: Developer testing tool generating mockup data logs.
+  - Interactive: Adjust quantities sliders, generate records, purge database.
+
+* Import/Export (ImportExport.jsx)
+  - Core Features: Bulk csv data uploads/downloads.
+  - Interactive: Choose model types, parse previews, run migration scripts.
+
+* Audit Trail (AuditTrailViewer.jsx)
+  - Core Features: Security logs detailing database writes, login events.
+  - Interactive: Search users, filter by operations type/timestamps.
+
+--------------------------------------------------------------------------------
+9. SUPPORT & PORTALS MODULE
+--------------------------------------------------------------------------------
+* Support Desk (SupportDesk.jsx)
+  - Core Features: Ticketing board, SLAs, customer chat consoles.
+  - Interactive: Reassign tickets, log replies, update priority tags.
+
+* Vendor Portal (VendorPortal.jsx)
+  - Core Features: Interface accessible to vendor accounts.
+  - Interactive: View purchase orders, submit vendor invoice PDFs, log profiles.
+
+* Target & Quotas (TargetQuotas.jsx)
+  - Core Features: Set customer support quotas and leaderboard performance.
+  - Interactive: Target setting forms, support staff achievements cards.
+================================================================================

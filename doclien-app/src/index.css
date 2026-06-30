@@ -1,0 +1,172 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: #1E2A3A;
+  --color-brand-charcoal: #2D3E50;
+  --color-brand-purple: #7C3AED;
+  --color-brand-yellow: #FBBF24;
+}
+
+@layer base {
+  body {
+    @apply bg-[#e0e5ec] text-[#2D3E50] antialiased selection:bg-brand-purple/30 selection:text-brand-navy;
+  }
+}
+
+@utility shadow-neu-light {
+  box-shadow: 9px 9px 16px rgba(163, 177, 198, 0.6), -9px -9px 16px rgba(255, 255, 255, 0.5);
+}
+
+@utility shadow-neu-inset {
+  box-shadow: inset 6px 6px 10px rgba(163, 177, 198, 0.6), inset -6px -6px 10px rgba(255, 255, 255, 0.5);
+}
+
+@utility shadow-neu-dark {
+  box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.2), -10px -10px 20px rgba(255, 255, 255, 0.05);
+}
+
+@utility shadow-neu-inset-dark {
+  box-shadow: inset 4px 4px 8px rgba(0, 0, 0, 0.3), inset -4px -4px 8px rgba(255, 255, 255, 0.05);
+}
+
+/* LIQUID GLASSMORPHISM DESIGN SYSTEM - Denser White Theme */
+
+@utility glass-card {
+  background-color: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.08), inset 0 0 12px rgba(255, 255, 255, 0.2);
+}
+
+@utility glass-panel {
+  background-color: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(28px);
+  -webkit-backdrop-filter: blur(28px);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 24px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.06);
+}
+
+@utility glass-sidebar {
+  background-color: rgba(30, 42, 58, 0.92); /* Darker for white text */
+  backdrop-filter: blur(28px);
+  -webkit-backdrop-filter: blur(28px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+@utility glass-modal {
+  background-color: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(35px);
+  -webkit-backdrop-filter: blur(35px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 20px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25), inset 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+@layer base {
+  /* Automatically highlight/glow text that is directly on background video (not inside glass boxes) */
+  h1:not(.glass-panel *):not(.glass-card *):not(.glass-sidebar *):not(.glass-modal *),
+  h2:not(.glass-panel *):not(.glass-card *):not(.glass-sidebar *):not(.glass-modal *),
+  h3:not(.glass-panel *):not(.glass-card *):not(.glass-sidebar *):not(.glass-modal *),
+  p:not(.glass-panel *):not(.glass-card *):not(.glass-sidebar *):not(.glass-modal *),
+  span:not(.glass-panel *):not(.glass-card *):not(.glass-sidebar *):not(.glass-modal *):not(.badge *) {
+    text-shadow: 0 2px 10px rgba(255, 255, 255, 0.95), 0 0 20px rgba(255, 255, 255, 0.8), 0 0 30px rgba(255, 255, 255, 0.6);
+    color: #1E2A3A !important; /* Force darker text color to stand out on the white glow */
+  }
+}
+
+@utility glass-input {
+  background-color: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+@utility glass-button {
+  background-color: rgba(124, 58, 237, 0.15); /* Brand purple with low opacity */
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(124, 58, 237, 0.3);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(124, 58, 237, 0.1);
+  transition: all 0.3s ease;
+
+  &:hover {
+    background-color: rgba(124, 58, 237, 0.25);
+    border-color: rgba(124, 58, 237, 0.5);
+    box-shadow: 0 4px 16px rgba(124, 58, 237, 0.2);
+  }
+}
+
+@layer base {
+  /* Premium Custom Scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(124, 58, 237, 0.3); /* subtle purple */
+    border-radius: 10px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(124, 58, 237, 0.6);
+  }
+}
+
+@utility hide-scrollbar {
+  -ms-overflow-style: none !important;  /* IE and Edge */
+  scrollbar-width: none !important;  /* Firefox */
+  
+  &::-webkit-scrollbar {
+    display: none !important;
+    width: 0 !important;
+    background: transparent !important;
+  }
+}
+@keyframes shimmer {
+  0% { transform: translateX(-150%) skewX(-20deg); }
+  50% { transform: translateX(150%) skewX(-20deg); }
+  100% { transform: translateX(150%) skewX(-20deg); }
+}
+
+@utility glass-shimmer {
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(
+      to right,
+      transparent 0%,
+      rgba(255, 255, 255, 0.4) 30%,
+      rgba(0, 0, 0, 0.05) 50%,
+      rgba(255, 255, 255, 0.4) 70%,
+      transparent 100%
+    );
+    animation: shimmer 3s infinite ease-in-out;
+    pointer-events: none;
+    z-index: 1;
+  }
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
+
+@utility animate-float {
+  animation: float 5s ease-in-out infinite;
+}
